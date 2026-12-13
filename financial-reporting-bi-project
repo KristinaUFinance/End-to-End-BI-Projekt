@@ -1,0 +1,11 @@
+financial-reporting-bi-project/
+│
+├── data/
+│   └── financial_data.csv
+│
+├── sql/
+│   └── financial_analysis.sql
+│
+├── README.md
+│
+└── screenshots/
